@@ -1,0 +1,26 @@
+[
+  {
+    "file": "01_corn_maize_common_rust.jpg",
+    "label": "Corn_(maize)___Common_rust_"
+  },
+  {
+    "file": "02_potato_healthy.jpg",
+    "label": "Potato___healthy"
+  },
+  {
+    "file": "03_tomato_early_blight.jpg",
+    "label": "Tomato___Early_blight"
+  },
+  {
+    "file": "04_apple_apple_scab.jpg",
+    "label": "Apple___Apple_scab"
+  },
+  {
+    "file": "05_blueberry_healthy.jpg",
+    "label": "Blueberry___healthy"
+  },
+  {
+    "file": "06_cherry_including_sour_powdery_mildew.jpg",
+    "label": "Cherry_(including_sour)___Powdery_mildew"
+  }
+]

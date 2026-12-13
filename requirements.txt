@@ -1,0 +1,7 @@
+torch
+transformers>=4.46
+datasets
+Pillow
+scikit-learn
+matplotlib
+numpy
